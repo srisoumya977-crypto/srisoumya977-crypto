@@ -8,7 +8,7 @@
 ---
 
 ### 🚀 Featured Projects
-* **Spring Boot Backend Project** — RESTful backend application built with Java and Spring Boot.
-* **Placement Prediction** — Machine learning model predicting campus placement outcomes using Python.
-* **ShellForge** — Custom Unix shell written in C supporting pipes, redirection, and Linux IPC.
-* **Emergency Evacuation Planner** — Pathfinding web app built with Python & Flask using BFS, A*, and Minimax.
+* **[CampusFlow](https://github.com/srisoumya977-crypto/CampusFlow)** — University campus resource & booking management system built in Java using AVL/B+ trees, Segment/Fenwick trees, and graph algorithms.
+* **[GlucoTrend](https://github.com/srisoumya977-crypto/glucotrent)** — Continuous glucose monitoring (CGM) ML forecasting pipeline on GlucoBench with a Flask web app.
+* **[Placement Prediction System](https://github.com/srisoumya977-crypto/PlacementPredictionSystem)** — Machine learning placement predictor using EDA, classification models, and Flask.
+* **[Food-Chain](https://github.com/srisoumya977-crypto/Food-Chain-)** — Supply-chain distribution optimizer powered by Dinic's Maximum Flow algorithm in Java.
