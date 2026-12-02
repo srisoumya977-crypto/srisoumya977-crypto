@@ -13,6 +13,6 @@
 * **[Placement Prediction System](https://github.com/srisoumya977-crypto/PlacementPredictionSystem)** — Machine learning placement predictor using EDA, classification models, and Flask.
 * **[Food-Chain](https://github.com/srisoumya977-crypto/Food-Chain-)** — Supply-chain distribution optimizer powered by Dinic's Maximum Flow algorithm in Java.
 ---
+### 📊 GitHub Activity
+![GitHub Streak](https://streak-stats.demolab.com?user=srisoumya977-crypto&theme=github-dark-blue&hide_border=true)
 
-### 📊 GitHub Stats
-![Soumya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=srisoumya977-crypto&show_icons=true&theme=github_dark&hide_border=true)
