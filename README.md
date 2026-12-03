@@ -2,7 +2,7 @@
 **Computer Science & Engineering Undergrad** · Focused on Full-Stack Web Development, Systems Programming, and Machine Learning.
 
 - 🔭 **Currently working on:** Spring Boot backend APIs, ML prediction models, and core Java DSA.
-- 💻 **Tech Stack:** Java, Python, C, React, Vite, Spring Boot, Flask, SQL, Ubuntu Linux.
+- 💻 **Tech Stack:** Java, Python,  React, Vite, Spring Boot, Flask, Ubuntu Linux.
 - 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/soumya-sri-64367b2ba/) · srisoumya977@gmail.com
 
 ---
